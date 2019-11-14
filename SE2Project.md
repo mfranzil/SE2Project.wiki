@@ -9,4 +9,5 @@ Repository for the Software Engineering 2 exam project - UniTN.
 * Paolo Baiguera - [@paolobaigueraunitn](https://github.com/paolobaigueraunitn)
 
 ## Product Backlog
+The **product backlog** spreadsheet is available through the following link:
 https://docs.google.com/spreadsheets/d/1dSZzjTI4mY7FuAu7g6DJgYpbuNtNb0SmbE7BbcPZwf0/edit?usp=sharing
