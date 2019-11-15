@@ -1,5 +1,9 @@
 Repository for the Software Engineering 2 exam project - UniTN.
 
+## The project
+
+Our project is an application that proposes to create a virtual space for [slackliners](https://en.wikipedia.org/wiki/Slacklining) where they can share their slackline position with other members, along with rating and reviewing them on a map.
+
 ## Members
 
 * Matteo Franzil - [@mfranzil](https://github.com/mfranzil/)
