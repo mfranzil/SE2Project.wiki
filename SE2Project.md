@@ -10,3 +10,6 @@ Repository for the Software Engineering 2 exam project - UniTN.
 
 ## Product Backlog
 The **product backlog** spreadsheet is available [here](https://docs.google.com/spreadsheets/d/1dSZzjTI4mY7FuAu7g6DJgYpbuNtNb0SmbE7BbcPZwf0/edit?usp=sharing).
+
+## Sprint Backlog
+The **first sprint backlog** spreadsheet is available [here](https://docs.google.com/spreadsheets/d/160tIacNnlyUm6hzJuWF-rR0JcASFfP-v2nFWfdOy34E/edit?usp=sharing).
