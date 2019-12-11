@@ -24,11 +24,11 @@ Documentation for the API is available on **SwaggerHub** [here](https://app.swag
 
 ## Product Backlog
 
-The **product backlog** is available [here](./product_backlog.md).
+The **product backlog** is available [here](./ProductBacklog).
 
 ## Sprint Backlog
 
-The **sprint backlog** is available [here](./sprint_backlog.md).
+The **sprint backlog** is available [here](./SprintBacklog).
 
 ## Configuration
 
