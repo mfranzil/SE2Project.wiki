@@ -11,8 +11,8 @@ Our project is an application that proposes to create a virtual space for [slack
 * Matteo Franzil (192198) - [@mfranzil](https://github.com/mfranzil/)
 * Simone Nascivera (193246) - [@simonenascivera](https://github.com/SimoneNascivera)
 * Daniele Parmeggiani (193729) - [@dpdani](https://github.com/dpdani)
-* Stefano Facchini(195982) - [@stefano-facchini](https://github.com/stefano-facchini)
-* Paolo Baiguera (193006) - [@paolobaigueraunitn](https://github.com/paolobaigueraunitn)
+* Stefano Facchini (195982) - [@stefano-facchini](https://github.com/stefano-facchini)
+* Paolo Baiguera (194008) - [@paolobaigueraunitn](https://github.com/paolobaigueraunitn)
 
 ## Heroku link
 
@@ -29,6 +29,10 @@ The **product backlog** is available [here](./ProductBacklog).
 ## Sprint Backlog
 
 The **sprint backlog** is available [here](./SprintBacklog).
+
+## Project Report
+
+The **project report** is available [here](./ProjectReport).
 
 ## Configuration
 
