@@ -26,7 +26,7 @@ In the end, we settled on 10 user stories, which are available in the [Product B
 
 ### Final API list
 
-The following is a summary of the implemented features for <quick reference. Please refer to the Product Backlog for information about the user story IDs.
+The following is a summary of the implemented features for quick reference. Please refer to the Product Backlog for information about the user story IDs.
 
 | API          | Method                         | User Story ID    | Description                                                                                      |
 | ------------ | ------------------------------ | ---------------- | ------------------------------------------------------------------------------------------------ |
