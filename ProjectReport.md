@@ -1,6 +1,6 @@
 # Project Report
 
-The following is a report detailing the SCRUM process used, the decisions made and the implemented work for the Software Engineering 2 exam project.
+The following is a report detailing the SCRUM process used, the decisions made and the work implemented for the Software Engineering 2 exam project.
 
 This report was written by the "**NonSonoPrompt**" group, consisting of Matteo Franzil, Simone Nascivera, Daniele Parmeggiani, Stefano Facchini, and Paolo Baiguera.
 
